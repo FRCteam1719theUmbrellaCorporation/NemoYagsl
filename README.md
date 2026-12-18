@@ -1,3 +1,5 @@
+### <mark> THIS REPOSITORY HAS BEEN ARCHIVED </mark>
+
 [![CI](https://github.com/FRCteam1719theUmbrellaCorporation/NemoYagsl/actions/workflows/main.yml/badge.svg)](https://github.com/FRCteam1719theUmbrellaCorporation/NemoYagsl/actions/workflows/main.yml)
 
 # 1719Code2025
